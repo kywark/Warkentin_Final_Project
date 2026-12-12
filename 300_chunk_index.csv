@@ -1,0 +1,123 @@
+chunk_file,story,class,words,para_ids,narrators,voices
+1.0_frame_01.txt,1,frame,302,1,John,
+1.0_frame_02.txt,1,frame,345,1.0;2.0;3.0,John,
+1.0_frame_03.txt,1,frame,392,4.0;5.0,John,
+1.0_frame_04.txt,1,frame,217,6.0;7.0,John,
+1.0_mixed_01.txt,1,mixed,302,8.0;9.0;10.0;11.0;12.0;13.0;14.0;15.0,John,John;Julius
+1.0_mixed_02.txt,1,mixed,227,16.0;17.0;18.0;19.0;20.0;21.0;22.0;23.0,John,John;Julius
+1.0_dialect_01.txt,1,dialect,328,24.0;25.0;26.0;27.0,Julius,Julius
+1.0_dialect_02.txt,1,dialect,331,28.0;29.0,Julius,Julius
+1.0_dialect_03.txt,1,dialect,341,30.0;31.0;32.0,Julius,Julius
+1.0_dialect_04.txt,1,dialect,369,33.0;34.0;35.0,Julius,Julius
+1.0_dialect_05.txt,1,dialect,343,36.0;37.0,Julius,Julius
+1.0_dialect_06.txt,1,dialect,465,38.0;39.0,Julius,Julius
+1.0_dialect_07.txt,1,dialect,349,40.0;41.0;42.0;43.0;44.0;45.0,Julius,Henry's Master;Julius;Mars Dugal'
+1.0_dialect_08.txt,1,dialect,366,46.0;47.0,Julius,Julius
+1.0_dialect_09.txt,1,dialect,391,48.0;49.0;50.0,Julius,Julius
+1.0_dialect_10.txt,1,dialect,168,51.0;52.0,Julius,Julius
+1.0_mixed_03.txt,1,mixed,148,53.0;54.0;55.0;56.0,John,Annie;Julius
+1.0_frame_05.txt,1,frame,201,57.0;58.0,John,
+2.0_frame_01.txt,2,frame,350,1.0;2.0;3.0,John,
+2.0_frame_02.txt,2,frame,243,4,John,
+2.0_mixed_01.txt,2,mixed,163,5.0;6.0;7.0;8.0,John,Annie;Julius
+2.0_dialect_01.txt,2,dialect,330,9.0;10.0,Julius,Julius
+2.0_dialect_02.txt,2,dialect,387,11.0;12.0;13.0;14.0,Julius,Julius;Mars Marrabo
+2.0_dialect_03.txt,2,dialect,384,15.0;16.0;17.0;18.0;19.0;20.0;21.0;22.0;23.0;24.0;25.0;26.0,Julius,Julius;Sandy;Tenie
+2.0_dialect_04.txt,2,dialect,334,27.0;28.0;29.0,Julius,Julius
+2.0_dialect_05.txt,2,dialect,465,30.0;31.0;32.0,Julius,Julius
+2.0_dialect_06.txt,2,dialect,433,33.0;34.0;35.0;36.0,Julius,Julius
+2.0_dialect_07.txt,2,dialect,386,37.0;38.0;39.0,Julius,Julius
+2.0_dialect_08.txt,2,dialect,340,40.0;41.0,Julius,Julius
+2.0_dialect_09.txt,2,dialect,280,42.0;43.0,Julius,Julius
+2.0_mixed_02.txt,2,mixed,70,44.0;45.0;46.0;47.0,John,Annie;John
+2.0_frame_03.txt,2,frame,372,48.0;49.0;50.0;51.0;52.0;53.0;54.0;55.0;56.0;57.0;58.0;59.0,John,Annie;John
+3.0_frame_01.txt,3,frame,389,1.0;2.0;3.0,John,
+3.0_mixed_01.txt,3,mixed,338,4.0;5.0;6.0;7.0;8.0;9.0,John,John;Julius
+3.0_mixed_02.txt,3,mixed,264,10.0;11.0;12.0;13.0;14.0;15.0,John,Annie;John;Julius
+3.0_dialect_01.txt,3,dialect,310,16.0;17.0,Julius,Julius
+3.0_dialect_02.txt,3,dialect,468,18.0;19.0;20.0;21.0,Julius,Julius
+3.0_dialect_03.txt,3,dialect,327,22.0;23.0;24.0;25.0,Julius,Julius
+3.0_dialect_04.txt,3,dialect,318,26.0;27.0;28.0;29.0;30.0,Julius,Aun' Peggy;Julius;Solomon
+3.0_dialect_05.txt,3,dialect,380,31.0;32.0;33.0;34.0;35.0,Julius,Julius;Mars Dunkin;Mars Jeems;Ole Nick
+3.0_dialect_06.txt,3,dialect,387,36.0;37.0;38.0;39.0;40.0;41.0;42.0;43.0;44.0;45.0,Julius,Julius;Mars Jeems;Mars Johnson
+3.0_dialect_07.txt,3,dialect,367,46.0;47.0,Julius,Julius
+3.0_dialect_08.txt,3,dialect,324,48.0;49.0;50.0;51.0;52.0;53.0;54.0;55.0;56.0,Julius,Aun' Peggy;Julius;Solomon
+3.0_dialect_09.txt,3,dialect,392,57.0;58.0;59.0;60.0;61.0;62.0,Julius,Aun' Peggy;Julius;Solomon
+3.0_dialect_10.txt,3,dialect,301,63.0;64.0;65.0;66.0;67.0;68.0,Julius,Julius;Mars Jeems;Solomon
+3.0_dialect_11.txt,3,dialect,328,69.0;70.0;71.0;72.0;73.0;74.0;75.0,Julius,Julius;Mars Jeems;Solomon
+3.0_dialect_12.txt,3,dialect,318,76.0;77.0;78.0;79.0;80.0;81.0;82.0;83.0,Julius,Julius;Mars Jeems;Ole Nick
+3.0_dialect_13.txt,3,dialect,309,84.0;85.0;86.0;87.0;88.0,Julius,Julius;Mars Jeems;Ole Nick
+3.0_dialect_14.txt,3,dialect,473,89.0;90.0;91.0,Julius,Julius;Mars Jeems
+3.0_mixed_03.txt,3,mixed,288,92.0;93.0;94.0;95.0;96.0;97.0;98.0,John,Annie;John;Julius
+3.0_frame_02.txt,3,frame,197,99.0;100.0;101.0;102.0,John,Annie;John
+4.0_frame_01.txt,4,frame,221,1.0;2.0,John,
+4.0_mixed_01.txt,4,mixed,304,3.0;4.0;5.0;6.0;7.0;8.0;9.0;10.0;11.0;12.0;13.0;14.0;15.0,John,Annie;John;Julius
+4.0_mixed_02.txt,4,mixed,205,16.0;17.0;18.0;19.0;20.0;21.0;22.0;23.0;24.0,John,Annie;John;Julius
+4.0_dialect_01.txt,4,dialect,368,25.0;26.0;27.0,Julius,Julius
+4.0_dialect_02.txt,4,dialect,320,28.0;29.0;30.0,Julius,Julius
+4.0_dialect_03.txt,4,dialect,410,31.0;32.0;33.0;34.0;35.0,Julius,Julius;Mars Jim;Po' W'ite Man
+4.0_dialect_04.txt,4,dialect,306,36.0;37.0;38.0,Julius,Julius;Unnamed Slave
+4.0_dialect_05.txt,4,dialect,337,39.0;40.0;41.0;42.0;43.0;44.0;45.0,Julius,Dan;Julius;Sally
+4.0_dialect_06.txt,4,dialect,303,46.0;47.0,Julius,Julius
+4.0_dialect_07.txt,4,dialect,320,48.0;49.0;50.0;51.0,Julius,Julius
+4.0_dialect_08.txt,4,dialect,347,52.0;53.0;54.0;55.0;56.0;57.0;58.0,Julius,Brer Pete;Cunjuh Man;Julius
+4.0_dialect_09.txt,4,dialect,311,59.0;60.0;61.0;62.0;63.0;64.0;65.0,Julius,Cunjuh Man;Julius
+4.0_dialect_10.txt,4,dialect,273,66.0;67.0;68.0,Julius,Cunjuh Man;Julius
+4.0_mixed_03.txt,4,mixed,363,69.0;70.0;71.0;72.0,John,Annie;Julius
+4.0_mixed_04.txt,4,mixed,101,73.0;74.0,John,John;Julius
+4.0_frame_02.txt,4,frame,321,75.0;76.0,John,
+5.0_frame_01.txt,5,frame,253,1.0;2.0;3.0;4.0,John,Physician
+5.0_mixed_01.txt,5,mixed,333,5.0;6.0;7.0;8.0;9.0;10.0;11.0;12.0;13.0;14.0;15.0;16.0;17.0,John,Annie;John;Julius
+5.0_mixed_02.txt,5,mixed,168,18.0;19.0;20.0;21.0;22.0,John,John;Julius
+5.0_dialect_01.txt,5,dialect,349,23.0;24.0;25.0,Julius,Julius
+5.0_dialect_02.txt,5,dialect,316,26.0;27.0;28.0;29.0;30.0;31.0;32.0;33.0;34.0,Julius,Julius;Kunnel Pen'leton;Lightnin' Bug's owner
+5.0_dialect_03.txt,5,dialect,310,35.0;36.0;37.0;38.0;39.0;40.0;41.0;42.0,Julius,Julius;Kunnel Pen'leton;Lightnin' Bug's owner;Sis' Becky
+5.0_dialect_04.txt,5,dialect,327,43.0;44.0;45.0;46.0;47.0;48.0;49.0,Julius,Becky;Julius;Lightnin' Bug's owner
+5.0_dialect_05.txt,5,dialect,307,50.0;51.0;52.0;53.0;54.0;55.0;56.0,Julius,Aun' Nancy;Aun' Peggy;Julius
+5.0_dialect_06.txt,5,dialect,306,57.0;58.0;59.0,Julius,Julius
+5.0_dialect_07.txt,5,dialect,309,60.0;61.0,Julius,Julius
+5.0_dialect_08.txt,5,dialect,440,62.0;63.0;64.0;65.0;66.0;67.0;68.0;69.0;70.0,Julius,Aun' Nancy;Aun' Peggy;Julius
+5.0_dialect_09.txt,5,dialect,363,71.0;72.0;73.0;74.0;75.0;76.0,Julius,Julius;Kunnel Pen'leton
+5.0_dialect_10.txt,5,dialect,351,77.0;78.0;79.0,Julius,Julius;Lightnin' Bug's owner
+5.0_dialect_11.txt,5,dialect,252,80,Julius,Julius
+5.0_mixed_03.txt,5,mixed,264,81.0;82.0;83.0;84.0;85.0;86.0;87.0;88.0;89.0;90.0,John,Annie;John;Julius
+5.0_frame_02.txt,5,frame,131,91.0;92.0;93.0,John,Annie
+6.0_frame_01.txt,6,frame,315,1.0;2.0;3.0;4.0;5.0;6.0,John,Annie;John
+6.0_frame_02.txt,6,frame,100,7.0;8.0,John,
+6.0_mixed_01.txt,6,mixed,301,9.0;10.0;11.0;12.0;13.0;14.0;15.0;16.0;17.0;18.0;19.0,John,John;Julius
+6.0_mixed_02.txt,6,mixed,244,20.0;21.0;22.0;23.0;24.0;25.0;26.0;27.0,John,Annie;John;Julius
+6.0_dialect_01.txt,6,dialect,349,28.0;29.0;30.0;31.0,Julius,Julius
+6.0_dialect_02.txt,6,dialect,370,32.0;33.0;34.0;35.0;36.0,Julius,Julius;Mahaly
+6.0_dialect_03.txt,6,dialect,366,37.0;38.0;39.0;40.0;41.0,Julius,Aun' Peggy;Julius
+6.0_dialect_04.txt,6,dialect,327,42.0;43.0;44.0,Julius,Julius
+6.0_dialect_05.txt,6,dialect,304,45.0;46.0,Julius,Julius
+6.0_dialect_06.txt,6,dialect,319,47.0;48.0;49.0;50.0;51.0;52.0;53.0,Julius,Dan;Julius;Unk' Jube
+6.0_dialect_07.txt,6,dialect,327,54.0;55.0;56.0;57.0;58.0;59.0;60.0;61.0;62.0;63.0;64.0,Julius,Dan;Unk' Jube
+6.0_dialect_08.txt,6,dialect,301,65.0;66.0;67.0;68.0;69.0;70.0,Julius,Dan;Julius;Unk' Jube
+6.0_dialect_09.txt,6,dialect,339,71.0;72.0;73.0;74.0;75.0;76.0;77.0;78.0,Julius,Dan;Julius;Mahaly;Unk' Jube
+6.0_dialect_10.txt,6,dialect,361,79.0;80.0;81.0;82.0;83.0,Julius,Julius;Mahaly
+6.0_dialect_11.txt,6,dialect,300,84.0;85.0;86.0,Julius,Julius;Unk' Jube
+6.0_dialect_12.txt,6,dialect,425,87.0;88.0;89.0;90.0;91.0,Julius,Julius;Unk' Jube
+6.0_dialect_13.txt,6,dialect,141,92,Julius,Julius
+6.0_mixed_03.txt,6,mixed,210,93.0;94.0,John,Julius
+6.0_frame_03.txt,6,frame,189,95,John,
+7.0_frame_01.txt,7,frame,341,1.0;2.0;3.0;4.0,John,Mabel;Malcolm Murchison
+7.0_frame_02.txt,7,frame,286,5.0;6.0;7.0;8.0;9.0,John,Annie
+7.0_mixed_01.txt,7,mixed,313,10.0;11.0;12.0;13.0;14.0;15.0;16.0;17.0;18.0;19.0;20.0,John,Annie;John;Julius
+7.0_mixed_02.txt,7,mixed,388,21.0;22.0;23.0;24.0;25.0;26.0;27.0;28.0;29.0;30.0;31.0;32.0;33.0;34.0;35.0;36.0;37.0;38.0;39.0;40.0;41.0;42.0,John,Annie;John;Julius;Mabel
+7.0_dialect_01.txt,7,dialect,353,43.0;44.0;45.0;46.0,Julius,Julius;Mars' Dugal
+7.0_dialect_02.txt,7,dialect,347,47.0;48.0;49.0;50.0,Julius,Hannibal;Julius
+7.0_dialect_03.txt,7,dialect,307,51.0;52.0;53.0;54.0,Julius,Aun' Peggy;Julius
+7.0_dialect_04.txt,7,dialect,398,55.0;56.0;57.0;58.0,Julius,Julius;Mars' Dugal
+7.0_dialect_05.txt,7,dialect,332,59.0;60.0,Julius,Julius
+7.0_dialect_06.txt,7,dialect,327,61.0;62.0;63.0;64.0;65.0;66.0;67.0;68.0;69.0;70.0,Julius,Chloe;Hannibal;Julius
+7.0_dialect_07.txt,7,dialect,370,71.0;72.0;73.0,Julius,Julius
+7.0_dialect_08.txt,7,dialect,315,74.0;75.0;76.0;77.0,Julius,Julius;Mars' Dugal
+7.0_dialect_09.txt,7,dialect,441,78.0;79.0;80.0;81.0;82.0;83.0;84.0;85.0,Julius,Chloe;Hannibal;Julius
+7.0_dialect_10.txt,7,dialect,334,86.0;87.0;88.0;89.0,Julius,Julius
+7.0_dialect_11.txt,7,dialect,202,90.0;91.0,Julius,Julius
+7.0_mixed_03.txt,7,mixed,389,92.0;93.0;94.0;95.0;96.0;97.0;98.0;99.0;100.0;101.0;102.0;103.0;104.0;105.0;106.0;107.0;108.0,John,Annie;John;Marshall
+7.0_frame_03.txt,7,frame,182,109.0;110.0,John,
+,,,37402,,,
+,,,,,,
+,,20,5347,267.35,,
